@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Strategic Investment 💰 | AI Financial Intelligence Platform</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Import custom fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;600;700&display=swap');
+
+        /* Define Neon Color Variables */
+        :root {
+            --neon-blue: #06b6d4; /* Tailwind Cyan-500 */
+            --neon-cyan: #3b82f6; /* Tailwind Blue-500 */
+            --neon-gold: #facc15; /* Tailwind Amber-400 */
+            --text-color-dark: #f1f5f9;
+            --text-color-light: #111827;
+            --bg-dark: linear-gradient(135deg, #0f172a, #1e3a8a);
+            --bg-light: linear-gradient(135deg, #f8fafc, #e2e8f0);
+        }
+
+        /* Dark Mode Default (forced by styles) */
+        body {
+            background: var(--bg-dark);
+            color: var(--text-color-dark);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 1rem;
+            scroll-behavior: smooth;
+        }
+        .card {
+            background: rgba(15, 23, 42, 0.85);
+        }
+        table {
+            background: rgba(15, 23, 42, 0.9);
+        }
+        
+        /* Light Mode Fallback (optional, but good practice) */
+        @media (prefers-color-scheme: light) {
+            body {
+                background: var(--bg-light);
+                color: var(--text-color-light);
+            }
+            .card {
+                background: rgba(255, 255, 255, 0.85);
+            }
+            table {
+                background: rgba(255, 255, 255, 0.9);
+            }
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            text-align: center;
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--neon-gold);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .card {
+            border-left-width: 4px;
+            border-radius: 0.75rem;
+            padding: 0.9rem;
+            margin-bottom: 0.8rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-3px); }
+
+        .card-red { border-color: #ef4444; }
+        .card-green { border-color: #10b981; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 1.5rem;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            table-layout: fixed; /* Ensures columns respect widths */
+        }
+
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            font-size: 1rem;
+            word-wrap: break-word;
+            white-space: normal;
+        }
+
+        th {
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-cyan));
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        td {
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.95rem; /* Slightly reduced font size for dense tables */
+        }
+        
+        .footer-note {
+            font-size: 0.9rem;
+            color: #94a3b8;
+            padding: 0.5rem 0;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            h1 { font-size: 3rem; }
+            th, td { font-size: 1rem; }
+        }
+        
+        /* Print Styles for PDF generation */
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+            .card {
+                background: #f8fafc !important;
+                border: 1px solid #e2e8f0;
+                box-shadow: none;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            table {
+                background: white !important;
+                border: 1px solid #ccc;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            th {
+                background: #e0f2f7 !important;
+                color: #0c4a6e !important;
+                border-bottom: 2px solid #0c4a6e;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            td {
+                border-bottom: 1px solid #e2e8f0;
+                font-size: 0.75rem; /* Ensure small print font for max fit */
+            }
+            h1, h2 {
+                color: #111827 !important;
+                -webkit-text-fill-color: #111827 !important;
+                background: none !important;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <main class="max-w-6xl mx-auto">
+        <h1>Your Strategic Investment 💰</h1>
+        <p style="text-align:center; margin-bottom:1rem; font-size:1rem;">
+            AI Financial Intelligence Platform: Maximize Cash Flow and Foresight
+        </p>
+
+        <!-- ROI SECTION -->
+        <h2>⚡ Strategic Advantage</h2>
+        
+        <div class="grid md:grid-cols-2 gap-4">
+            <!-- Cost of the Past Card -->
+            <div class="card card-red">
+                <h3>❌ The Cost of the Past</h3>
+                <ul class="space-y-2 list-disc list-inside">
+                    <li>❌ <strong>Unacceptable Financial Leakage:</strong> Errors create compliance risk and cost up to **\$58 per expense report** in remediation and reprocessing time.</li>
+                    <li>❌ <strong>Lack of Operational Agility:</strong> Human staff represents a fixed, high operational cost that **cannot scale down** during lean periods or market shifts.</li>
+                    <li>❌ <strong>Absence of Real-Time Foresight:</strong> Relying on retrospective reporting means decisions are based on **lagging indicators**, sacrificing competitive advantage.</li>
+                </ul>
+            </div>
+            
+            <!-- Value of AI Card -->
+            <div class="card card-green">
+                <h3>✅ The Value of AI (Your Investment)</h3>
+                <ul class="space-y-2 list-disc list-inside">
+                    <li>✅ <strong>Guaranteed Precision:</strong> OCR reduces human error by up to 90%, ensuring every transaction is accurate and audit-ready, saving money in the long run.</li>
+                    <li>✅ <strong>Scalable Efficiency:</strong> Subscription scales perfectly with your business. A fraction of a single part-time hire, with **24/7 precision**.</li>
+                    <li>✅ <strong>Real-Time Intelligence:</strong> Instant insights and predictive budget alerts as transactions occur — empowering **proactive decisions**, not reactive ones.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- FEATURE COMPARISON TABLE -->
+        <h2>📊 Platform Feature Comparison</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">Feature</th>
+                    <th style="width: 23.33%;">Starter</th>
+                    <th style="width: 23.33%;">Pro</th>
+                    <th style="width: 23.33%;">Business</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Core Setup & Access -->
+                <tr>
+                    <td class="font-bold">Users / Roles</td>
+                    <td>1 Admin / Admin only</td>
+                    <td>1 Admin + 1 User / Admin only</td>
+                    <td>3 (1 Admin + 2 Users) / Admin + User roles</td>
+                </tr>
+                <!-- Telegram Bot -->
+                <tr>
+                    <td class="font-bold">Telegram Bot</td>
+                    <td>Generic bot name</td>
+                    <td>Customizable bot name</td>
+                    <td>**Branded Business Bot** (Logo + Custom Messages)</td>
+                </tr>
+                <!-- Integration -->
+                <tr>
+                    <td class="font-bold">Integration & Sync</td>
+                    <td>Telegram + Google Sheets</td>
+                    <td>Telegram + Google Sheets</td>
+                    <td>Telegram + Google Sheets + **Google Drive**</td>
+                </tr>
+                <!-- User Input -->
+                <tr>
+                    <td class="font-bold">User Input</td>
+                    <td>Text, Image</td>
+                    <td>Text, Image</td>
+                    <td>Text, Image, **Voice**</td>
+                </tr>
+                <!-- Data Export -->
+                <tr>
+                    <td class="font-bold">Data Export & Sync</td>
+                    <td>Monthly Export – summary report download in CSV format.</td>
+                    <td>Weekly & Monthly Export – export data in CSV or Google Sheets.</td>
+                    <td>Real-Time Sync & Export – instant updates and exports to Google Sheets or CSV anytime</td>
+                </tr>
+                <!-- Email Reports -->
+                <tr>
+                    <td class="font-bold">Email Reports</td>
+                    <td>Basic Text Summary – simple expense and income recap sent weekly.</td>
+                    <td>Enhanced Email Report – includes charts, spending breakdown, and budget status.</td>
+                    <td>Custom Branded Report – includes company logo, color theme, and detailed analytics summary for team distribution.</td>
+                </tr>
+                <!-- Receipt OCR -->
+                <tr>
+                    <td class="font-bold">Receipt Photo OCR</td>
+                    <td>Receipt total only + Main category</td>
+                    <td>Per-item OCR — auto-categorizes each item up to sub-category</td>
+                    <td>**High-precision OCR** with double-check routines and deep category hierarchy</td>
+                </tr>
+                <!-- Categorization Depth -->
+                <tr>
+                    <td class="font-bold">Categorization Depth</td>
+                    <td>Basic (Main Categories)</td>
+                    <td>Advanced (Main and Sub-Category)</td>
+                    <td>**Deep hierarchy** (Multi-Level Categories)</td>
+                </tr>
+                <!-- Smart Projections -->
+                <tr>
+                    <td class="font-bold">Smart Projections</td>
+                    <td>❌</td>
+                    <td>✅ Auto-Categorization & Basic Trend Analysis</td>
+                    <td>✅ **Detailed Financial Forecasting & Scenario Analysis**</td>
+                </tr>
+                <!-- Budget Limit -->
+                <tr>
+                    <td class="font-bold">Budget Limits</td>
+                    <td>❌</td>
+                    <td>✅ Main categories only</td>
+                    <td>✅ **Deep limits** (Main + Sub-categories)</td>
+                </tr>
+                <!-- Budget Alerts -->
+                <tr>
+                    <td class="font-bold">90% / 100% Budget Alerts</td>
+                    <td>❌</td>
+                    <td>✅ Standard Alerts</td>
+                    <td>✅ **Multi-channel alerts** (Email, Telegram, Push)</td>
+                </tr>
+                <!-- Reporting Frequency -->
+                <tr>
+                    <td class="font-bold">Reporting Frequency</td>
+                    <td>Monthly</td>
+                    <td>Weekly and Monthly</td>
+                    <td>**Comprehensive:** Daily / Weekly / Monthly / Quarterly / Yearly</td>
+                </tr>
+                 <!-- Year Analysis & Reports -->
+                <tr>
+                    <td class="font-bold">Year Analysis & Reports</td>
+                    <td>❌</td>
+                    <td>Basic Year Summary (P&L overview)</td>
+                    <td>**Full-Year Analytics Suite** (YOY comparison, category trends, continuous tracking)</td>
+                </tr>
+                <!-- AI Insights & Recommendations -->
+                <tr>
+                    <td class="font-bold">AI Insights & Recommendations</td>
+                    <td>Basic suggestions</td>
+                    <td>Advanced suggestions</td>
+                    <td>**Full automation and trend analysis**</td>
+                </tr>
+                <!-- Scalability and Future -->
+                 <tr>
+                    <td class="font-bold">Extra Users (Monthly)</td>
+                    <td>$8 per additional user</td>
+                    <td>$17 per additional user</td>
+                    <td>$25 per additional user</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">Dashboard</td>
+                    <td>🔜 Coming Soon</td>
+                    <td>🔜 Coming Soon</td>
+                    <td>🔜 Coming Soon</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">Multi-Currency</td>
+                    <td>🔜 Coming Soon</td>
+                    <td>🔜 Coming Soon</td>
+                    <td>**🔜 Coming Soon**</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="footer-note">
+            *The following features are **included in all tiers:** Payment Method Scanning, Auto Totals, Income & Expense Tracking, Batch Actions (Create/Edit/Delete), Transaction Reference ID, and Data Edit / Delete.*
+        </p>
+        
+        <!-- SUPPORT TABLE -->
+        <h2>🧑‍💻 Support & Service Levels</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">Category</th>
+                    <th style="width: 23.33%;">Starter 💡</th>
+                    <th style="width: 23.33%;">Pro ⚙️</th>
+                    <th style="width: 23.33%;">Business 🏢</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="font-bold">💬 Support Type</td>
+                    <td>Email correspondence only</td>
+                    <td>Priority Chat + Email</td>
+                    <td>**Dedicated Support Engineer**</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">⏱️ Response Time</td>
+                    <td>48–72 hours</td>
+                    <td>Guaranteed Within 24 hours</td>
+                    <td>**Same-Day Resolution** (6–12 hrs)</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">🎓 Onboarding Help</td>
+                    <td>Basic guide</td>
+                    <td>Live walkthrough</td>
+                    <td>Personalized setup & training</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">🧩 Customization Help</td>
+                    <td>—</td>
+                    <td>1-time bot tweak</td>
+                    <td>**Full customization** & automation support</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">🔔 System Alerts</td>
+                    <td>Manual alert setup</td>
+                    <td>Smart reminders</td>
+                    <td>Automated alert & issue detection</td>
+                </tr>
+                <tr>
+                    <td class="font-bold">🛠️ Maintenance & Updates</td>
+                    <td>Auto patches</td>
+                    <td>Minor upgrades</td>
+                    <td>**Priority updates** & early access</td>
+                </tr>
+            </tbody>
+        </table>
+
+
+        <!-- PRICING TABLE -->
+        <h2>💲 Pricing (USD)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 25%;">Plan</th>
+                    <th style="width: 25%;">Setup Fee (One-time)</th>
+                    <th style="width: 25%;">Monthly Subscription</th>
+                    <th style="width: 25%;">Users Included</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="font-bold text-gray-400">Starter</td>
+                    <td>$188</td>
+                    <td>$44</td>
+                    <td>1 Admin</td>
+                </tr>
+                <tr>
+                    <td class="font-bold text-blue-400">Pro</td>
+                    <td>$530</td>
+                    <td>$80</td>
+                    <td>1 Admin + 1 User</td>
+                </tr>
+                <tr>
+                    <td class="font-bold text-green-400">Business</td>
+                    <td>$800</td>
+                    <td>$170</td>
+                    <td>3 (1 Admin + 2 Users)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="scroll-hint">🔹 End of Overview — scroll anytime to review features 🔹</p>
+    </main>
+</body>
+</html>
